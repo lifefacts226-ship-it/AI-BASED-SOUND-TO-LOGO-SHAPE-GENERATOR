@@ -1,0 +1,7 @@
+Your links are in: backend\backend\OPEN-THIS-URL.txt
+(created when START-WEB.bat is running)
+
+Example phone + PC (same Wi-Fi):
+  http://192.168.100.242:3002
+
+Phone: paste only that link in Chrome. Do not copy project folders.

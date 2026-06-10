@@ -1,0 +1,11 @@
+SOUND TO LOGO SHAPE GENERATOR — open in Chrome (desktop or phone)
+==================================================================
+
+BEST LINK (use this on PC and phone):
+http://127.0.0.1:3002
+
+PC only:
+http://127.0.0.1:3002
+
+Keep the server window open while using the app.
+Full guide: SETUP.txt in the project folder.

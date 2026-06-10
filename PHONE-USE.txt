@@ -1,0 +1,19 @@
+USE ON PHONE (no folders copied to phone)
+======================================
+
+You do NOT copy backend, frontend, or code to your phone.
+Your PC runs the app. The phone only opens it in Chrome.
+
+ON PC (one time each session):
+  1. Run backend\backend\START-WEB.bat
+  2. Keep that window open
+  3. Open OPEN-THIS-URL.txt and copy the phone link
+     (example: http://192.168.100.242:3002)
+
+ON PHONE:
+  1. Same Wi-Fi as the PC
+  2. Chrome -> address bar -> paste link -> Go
+  3. Use the app normally (upload, demo, logos)
+
+Nothing to install on the phone except Chrome.
+No project folders go on the phone.

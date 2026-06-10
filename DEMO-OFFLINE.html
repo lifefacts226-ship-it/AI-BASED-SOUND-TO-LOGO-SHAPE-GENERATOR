@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sound Logo — Offline Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .offline-banner {
+      margin: 16px;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: rgba(248, 113, 113, 0.15);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      color: #fecaca;
+      font-size: 0.9rem;
+      max-width: 640px;
+    }
+    .offline-banner strong { color: #fff; }
+    .page { padding: 24px; max-width: 720px; margin: 0 auto; }
+  </style>
+</head>
+<body data-theme="ocean">
+  <div class="page">
+    <div class="offline-banner">
+      <strong>Offline demo only</strong> — no server. Upload and full app need Node.js.
+      Install Node, then use <strong>http://127.0.0.1:3001</strong> via START-WEB.bat.
+    </div>
+    <h1 style="margin: 20px 0 8px; font-size: 1.8rem;">Sound Logo — Quick demo</h1>
+    <p style="color: var(--text-soft); margin-bottom: 20px;">Tap a voice to see sample logos (no install).</p>
+    <button type="button" class="voice-card" id="calm" style="margin-bottom: 10px;">
+      <span class="voice-card__emoji">&#127754;</span>
+      <span class="voice-card__info"><strong>Calm Wave</strong><small>Demo logos</small></span>
+    </button>
+    <button type="button" class="voice-card" id="pulse">
+      <span class="voice-card__emoji">&#9889;</span>
+      <span class="voice-card__info"><strong>Pulse Beat</strong><small>Demo logos</small></span>
+    </button>
+    <div id="grid" class="output__grid" style="margin-top: 24px; display: none;"></div>
+  </div>
+  <script>
+    var presets = {
+      calm: [
+        'https://images.unsplash.com/photo-1633419461186-7d40a38105ec?w=800&q=80',
+        'https://images.unsplash.com/photo-1558591710-4bf4f96065fb?w=800&q=80'
+      ],
+      pulse: [
+        'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&q=80',
+        'https://images.unsplash.com/photo-1614850523459-0c489454a0d5?w=800&q=80'
+      ]
+    };
+    function show(key) {
+      var grid = document.getElementById('grid');
+      grid.style.display = 'grid';
+      grid.innerHTML = '';
+      presets[key].forEach(function (url, i) {
+        var card = document.createElement('article');
+        card.className = 'logo-card';
+        card.innerHTML = '<p class="logo-card__num">Option ' + (i + 1) + '</p><img src="' + url + '" alt="Logo">';
+        grid.appendChild(card);
+      });
+    }
+    document.getElementById('calm').onclick = function () { show('calm'); };
+    document.getElementById('pulse').onclick = function () { show('pulse'); };
+  </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+SOUND LOGO SHAPE GENERATOR — WEB APP SETUP (English)
+====================================================
+
+Use this app like any website in Google Chrome — on your PC and on your phone.
+
+
+OPTION A — ONE LINK FOR DESKTOP + MOBILE (recommended)
+------------------------------------------------------
+1. Double-click:  backend\backend\START-WEB.bat
+2. Wait until the black window shows "PUBLIC WEB LINK".
+3. Copy that https:// link (also saved in OPEN-THIS-URL.txt).
+4. On DESKTOP: paste the link in Chrome address bar and press Enter.
+5. On MOBILE: paste the same link in Chrome (or Safari) and press Go.
+
+   • Works even if phone and PC are on different networks.
+   • Keep the START-WEB window open while you use the app.
+   • First run may download a small tunnel tool (needs internet once).
+
+
+OPTION B — SAME WiFi ONLY (faster, no internet tunnel)
+------------------------------------------------------
+1. Double-click:  backend\backend\START.bat
+2. Use the "Mobile (same WiFi)" link from the window on your phone.
+3. On PC use: http://127.0.0.1:3001
+
+   • Phone and PC must be on the same Wi-Fi.
+   • Allow Windows Firewall for Node.js if the phone cannot connect.
+
+
+INSTALL LIKE A REAL APP (optional)
+----------------------------------
+After the site opens in Chrome:
+
+  Desktop:  Click the install icon in the address bar (⊕ or computer icon)
+            → "Install Sound Logo…"
+
+  Android:  Menu (⋮) → "Install app" or "Add to Home screen"
+
+  iPhone:   Share → "Add to Home Screen"
+
+
+DO NOT DO THIS
+--------------
+× Do not double-click index.html — uploads and generate will not work.
+× Always open the app through the http:// or https:// link from START.bat.
+
+
+TROUBLESHOOTING
+---------------
+• "Server not running" → Run START-WEB.bat or START.bat again.
+• Phone cannot open link → Try START-WEB.bat (public link) instead of WiFi IP.
+• Tunnel slow first time → Wait 30 seconds; link appears in the console window.
+• Need Node.js → https://nodejs.org then run START-WEB.bat again.

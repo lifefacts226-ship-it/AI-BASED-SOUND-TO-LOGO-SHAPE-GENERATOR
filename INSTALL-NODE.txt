@@ -1,0 +1,17 @@
+WHY NO LINK APPEARED
+====================
+This app needs real Node.js from https://nodejs.org
+(Cursor's built-in Node cannot start the server.)
+
+FIX (5 minutes)
+---------------
+1. Open https://nodejs.org in Chrome
+2. Click "Download Node.js (LTS)"
+3. Run installer -> Next -> Next -> Finish
+4. Double-click START-WEB.bat again
+5. Wait for links in the black window + OPEN-THIS-URL.txt
+
+YOUR URLS AFTER FIX
+-------------------
+PC:     http://127.0.0.1:3001
+Phone:  https link from START-WEB (or Same WiFi link in the window)

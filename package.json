@@ -1,0 +1,13 @@
+{
+  "name": "ai-sound-logo-backend",
+  "version": "1.0.0",
+  "description": "Backend API for AI Sound to Logo Shape Generator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:web": "node run-launcher.js --web"
+  },
+  "dependencies": {
+    "localtunnel": "^2.0.2"
+  }
+}
